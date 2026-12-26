@@ -140,15 +140,15 @@
           <svg class="art" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <defs><linearGradient id="g1" x2="1" y2="1"><stop stop-color="#5b2a9e"/><stop offset="1" stop-color="#1b1038"/></linearGradient></defs>
             <path fill="url(#g1)" d="M0 0h400v190H0z"/>
-            <g transform="rotate(-9 200 100) translate(52 30)"><rect width="340" height="230" rx="10" fill="#120b27"/><rect width="340" height="26" rx="10" fill="#21153f"/><circle cx="16" cy="13" r="4" fill="#c084fc"/><rect x="250" y="8" width="74" height="10" rx="5" fill="#a855f7"/><g id="shelf"></g></g>
+            <g transform="rotate(-9 200 100) translate(52 30)"><rect width="340" height="230" rx="10" fill="#120b27"/><rect width="340" height="26" rx="10" fill="#21153f"/><circle cx="16" cy="13" r="4" fill="#c084fc"/><rect x="250" y="8" width="74" height="10" rx="5" fill="#a855f7"/><g id="plan"></g></g>
           </svg>
           <div>
-            <h3>Online Grocery Store</h3>
-            <p>A secure full stack grocery system with user login, product management and order processing.</p>
-            <p class="chips"><span>Spring Boot</span><span>React.js</span><span>MySQL</span><span>JWT</span></p>
+            <h3>Internship &ndash; NLC India Limited, Learning &amp; Development Centre</h3>
+            <p>Digitised student registration, training scheduling, fee collection, official training orders and completion certificates.</p>
+            <p class="chips"><span>Java 21</span><span>Spring Boot 3</span><span>Spring Security</span><span>Oracle</span><span>Thymeleaf</span></p>
             <details><summary>View details</summary>
-              <ul><li>RESTful APIs in Spring Boot connecting the frontend and backend</li><li>JWT authentication for secure user sessions</li><li>Responsive, user-friendly frontend in React.js</li></ul>
-            </details>
+              <ul><li>Developed training, payment and order modules using layered Spring Boot architecture and Oracle.</li><li>Implemented up to three training extensions and three fee instalments per training with client-side and server-side validation.</li><li>Generated single-page A4 training orders with fee summaries using OpenPDF and Excel exports using Apache POI.</li><li>Managed schema migrations and data clean-up using Liquibase; added overlapping guide assignment warnings and resolved data defects.</li><li>Worked with role-based access control and audit logging across modules.</li></ul>
+              <p class="chips"><span>Spring Data JPA</span><span>Liquibase</span><span>Bootstrap 5</span><span>JavaScript</span><span>OpenPDF</span><span>Apache POI</span></p></details>
           </div>
         </article>
         <article>
@@ -218,14 +218,14 @@
 {
   const $ = id => document.getElementById(id);
   const logo = (n, v = 'original') => `https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/${n}/${n}-${v}.svg`;
-  const store = 'Online Grocery Store', place = 'Placement Management System';
+  const nlc = 'NLC India Limited', place = 'Placement Management System';
   // name, icon, where it was used
   const skills = [
-    ['Java', 'java', store], ['Spring Boot', 'spring', store], ['React.js', 'react', store],
-    ['MySQL', 'mysql', 'Grocery and placement systems'], ['JavaScript', 'javascript', place], ['HTML5', 'html5', place],
+    ['Java', 'java', nlc], ['Spring Boot', 'spring', nlc], ['React.js', 'react', 'Frontend development'],
+    ['MySQL', 'mysql', place], ['JavaScript', 'javascript', place], ['HTML5', 'html5', place],
     ['CSS3', 'css3', place], ['PHP', 'php', place], ['Python', 'python', 'Mushroom Classification'],
     ['Bootstrap', 'bootstrap', 'Responsive layouts'], ['Git and GitHub', 'git', 'Version control'], ['Postman', 'postman', 'API testing'],
-    ['Maven', 'maven', 'Java builds'], ['REST APIs', '', store], ['JWT', '', 'User authentication'], ['Servlets', '', 'Java backend']
+    ['Maven', 'maven', 'Java builds'], ['REST APIs', '', nlc], ['JWT', '', 'User authentication'], ['Servlets', '', 'Java backend']
   ];
   const icon = ([n, i]) => i ? `<img src="${logo(i)}" alt="" width="30" height="30">` : '<svg><use href="#code"/></svg>';
   $('skillList').innerHTML = skills.map(s => `<li>${icon(s)}<b>${s[0]}</b><span>${s[2]}</span></li>`).join('');
@@ -233,11 +233,10 @@
     .map(n => { const s = skills.find(k => k[0] === n); return `<li><img src="${logo(s[1])}" alt="${n}" title="${n}" width="32" height="32"></li>`; }).join('');
 
   // artwork on the project cards
-  $('shelf').innerHTML = ['#f97316', '#22c55e', '#eab308', '#ef4444', '#a855f7', '#84cc16'].map((c, i) => {
-    const x = 16 + i % 3 * 106, y = 40 + (i > 2) * 92;
-    return `<rect x="${x}" y="${y}" width="96" height="82" rx="8" fill="#21153f"/><circle cx="${x + 48}" cy="${y + 30}" r="18" fill="${c}"/><path d="M${x + 48} ${y + 14}q4-10 12-8" stroke="#4ade80" stroke-width="4" fill="none"/><rect x="${x + 12}" y="${y + 60}" width="44" height="7" rx="3" fill="#6b5a9a"/><rect x="${x + 66}" y="${y + 57}" width="20" height="13" rx="4" fill="#a855f7"/>`;
-  }).join('');
-  $('people').innerHTML = [0, 1, 2, 3, 4].map(i => {
+  $('plan').innerHTML = Array.from({ length: 24 }, (_, i) =>
+    `<rect x="${20 + i % 6 * 29}" y="${42 + (i / 6 | 0) * 29}" width="23" height="23" rx="5" fill="${i > 6 && i < 11 ? '#a855f7' : i > 13 && i < 17 ? '#22c55e' : i > 18 && i < 22 ? '#f97316' : '#2a1c50'}"/>`
+  ).join('') + '<rect x="212" y="40" width="112" height="170" rx="6" fill="#f4f1ff"/><path d="M226 60h54" stroke="#6d5cf6" stroke-width="8"/><path d="M226 80h84M226 94h84M226 108h62" stroke="#bdb5e6" stroke-width="6"/><circle cx="296" cy="134" r="13" fill="#a855f7"/><path d="m290 134 5 5 8-9" stroke="#fff" stroke-width="3" fill="none"/>';
+$('people').innerHTML = [0, 1, 2, 3, 4].map(i => {
     const y = 18 + i * 34;
     return `<rect x="84" y="${y}" width="240" height="26" rx="6" fill="#f7f6ff"/><circle cx="100" cy="${y + 13}" r="8" fill="${['#8b7cf8', '#60a5fa', '#c084fc', '#818cf8', '#38bdf8'][i]}"/><rect x="118" y="${y + 9}" width="${[80, 64, 92, 70, 84][i]}" height="7" rx="3" fill="#b9b6d8"/><rect x="262" y="${y + 6}" width="50" height="14" rx="7" fill="${i % 2 ? '#d9d5fd' : '#6d5cf6'}"/>`;
   }).join('');
