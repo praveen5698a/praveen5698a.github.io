@@ -8,166 +8,228 @@
 <meta property="og:title" content="Praveen Kumar A | Full Stack Java Developer">
 <meta property="og:description" content="Projects, technical skills and contact details. Java, Spring Boot, React.js and MySQL.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231a45c8'/%3E%3Cpath d='M11 25V7h6.500a5.500 5.500 0 0 1 0 11H11' fill='none' stroke='%23fff' stroke-width='3.500'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://praveen5698a.github.io/">
+<meta name="theme-color" content="#050816">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236d5cf6'/%3E%3Cpath d='M12 10l-6 6 6 6M20 10l6 6-6 6' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<!-- line icons used across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11.500V17c3.500 3 8.500 3 12 0v-5.500M22 9v6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></symbol>
+</svg>
+
 <header>
   <div class="wrap bar">
-    <a class="name" href="#main">Praveen Kumar A</a>
+    <a class="brand" href="#home"><svg><use href="#code"/></svg>Praveen Kumar</a>
     <nav aria-label="Main">
-      <a href="#projects">Projects</a>
+      <a href="#home" class="on">Home</a>
+      <a href="#about">About</a>
       <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="btn hire" href="mailto:praveen5698a@gmail.com">Hire me<svg><use href="#arrow"/></svg></a>
   </div>
 </header>
 
 <main id="main">
-  <section class="wrap intro">
-    <div>
-      <h1>Full stack Java developer building secure, scalable web applications.</h1>
-      <p>I'm Praveen Kumar. I design and develop web applications end to end, from React.js interfaces to Spring Boot APIs and MySQL databases, with a focus on clean code, performance and security.</p>
-      <div class="actions">
-        <a class="btn" href="Praveen_Kumar_Resume.docx" download>Download resume</a>
-        <a class="btn line" href="mailto:praveen5698a@gmail.com">Email me</a>
-        <a class="btn line" href="https://www.linkedin.com/in/praveen5698a" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn line" href="https://github.com/praveen5698a" target="_blank" rel="noopener">GitHub</a>
+  <section id="home" class="hero">
+    <div class="wrap two">
+      <div>
+        <p class="tag">Full stack Java developer</p>
+        <h1>Hi, I'm <span>Praveen</span><br>I build web applications.</h1>
+        <p class="lead">I design and develop secure, scalable web applications end to end, with React.js, Spring Boot and MySQL.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View my work<svg><use href="#arrow"/></svg></a>
+          <a class="btn line" href="Praveen_Kumar_Resume.docx" download>Download CV<svg><use href="#down"/></svg></a>
+        </div>
+        <p class="small">Technologies I work with</p>
+        <ul class="logos" id="logos"></ul>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="dots"></div>
+        <div class="win editor">
+          <p><b>Developer.java</b><i></i></p>
+<pre><u>public class</u> <s>Developer</s> {
+
+  <s>String</s> name = <q>Praveen Kumar</q>;
+
+  <s>String</s>[] stack = {
+    <q>Java</q>, <q>Spring Boot</q>,
+    <q>React.js</q>, <q>MySQL</q>
+  };
+
+  <s>String</s> location = <q>Chennai</q>;
+}</pre>
+        </div>
+        <div class="win term">
+<pre><em>$</em> mvn spring-boot:run
+<em>$</em> npm start</pre>
+        </div>
+        <svg class="curl" viewBox="0 0 80 90"><path d="M50 84C20 84 6 62 20 54s26 12 10 18S-2 44 58 10M42 10l17-1-4 17"/></svg>
       </div>
     </div>
-    <dl class="facts">
-      <div><dt>Location</dt><dd>Chennai, India</dd></div>
-      <div><dt>Core stack</dt><dd>Java, Spring Boot, React.js, MySQL</dd></div>
-      <div><dt>Degree</dt><dd>B.E. Computer Science</dd></div>
-      <div><dt>Certification</dt><dd>Full Stack Java Developer, FITA Academy</dd></div>
-    </dl>
   </section>
 
-  <div id="projects">
-    <article class="feature">
-      <div class="wrap">
-        <div class="head">
-          <h2>Online Grocery Store</h2>
-          <p>A secure full stack grocery management system covering user login, product management and order processing.</p>
-        </div>
-        <ol class="flow three" aria-label="Application architecture">
-          <li><small>Frontend</small><b>React.js</b><span>Responsive, user-friendly interface</span></li>
-          <li><small>Backend</small><b>Spring Boot</b><span>RESTful APIs, with JWT authentication securing user sessions</span></li>
-          <li><small>Database</small><b>MySQL</b><span>Application data storage</span></li>
-        </ol>
-        <div class="detail">
-          <div>
-            <h3>What I built</h3>
-            <ul>
-              <li>RESTful APIs in Spring Boot for communication between frontend and backend</li>
-              <li>JWT authentication for secure user sessions</li>
-              <li>A responsive frontend in React.js</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Technologies</h3>
-            <p>Java, Spring Boot, React.js, MySQL, JWT</p>
-          </div>
-        </div>
+  <section id="about" class="alt">
+    <div class="wrap two">
+      <div>
+        <p class="tag">About me</p>
+        <h2>Focused on clean, secure full stack development</h2>
+        <p class="lead">I'm a detail-oriented developer based in Chennai with hands-on experience designing and developing web applications. I care about clean code, performance and security, and I work well in a team. I speak Tamil natively and English professionally.</p>
+        <a class="btn line" href="https://www.linkedin.com/in/praveen5698a" target="_blank" rel="noopener">More on LinkedIn<svg><use href="#arrow"/></svg></a>
       </div>
-    </article>
-
-    <article class="wrap project">
-      <div class="head">
-        <h2>Placement Management System</h2>
-        <p>A web platform that manages student placements, company registrations and interview scheduling.</p>
-      </div>
-      <ol class="flow three" aria-label="Application architecture">
-        <li><small>Users</small><b>Three interfaces</b><span>Students, placement officers and company HRs</span></li>
-        <li><small>Backend</small><b>PHP</b><span>Student profiles, job postings and application tracking</span></li>
-        <li><small>Database</small><b>MySQL</b><span>Registrations, job listings and placement records</span></li>
-      </ol>
-      <div class="detail">
-        <div>
-          <h3>What I built</h3>
-          <ul>
-            <li>Frontend interfaces for each of the three user groups</li>
-            <li>PHP functionality for profiles, job postings and application tracking</li>
-            <li>MySQL database operations behind registrations, listings and records</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Technologies</h3>
-          <p>HTML, CSS, JavaScript, PHP, MySQL</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="wrap project">
-      <div class="head">
-        <h2>Mushroom Classification Analysis</h2>
-        <p>A machine learning classifier that predicts whether a mushroom is edible or poisonous, completed as an IBM Developer Skill Network project.</p>
-      </div>
-      <ol class="flow four" aria-label="Machine learning workflow">
-        <li><small>Input</small><b>Real-world data</b><span>Mushroom datasets</span></li>
-        <li><small>Prepare</small><b>Preprocessing</b><span>Followed by feature engineering</span></li>
-        <li><small>Model</small><b>Classifier</b><span>Edible or poisonous</span></li>
-        <li class="result"><small>Result</small><b>90%+</b><span>Accuracy on evaluation</span></li>
-      </ol>
-      <div class="detail">
-        <div>
-          <h3>What I built</h3>
-          <ul>
-            <li>A classifier trained on real-world datasets</li>
-            <li>The data preprocessing and feature engineering steps</li>
-            <li>Model evaluation, with insights into safe and unsafe species</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Technologies</h3>
-          <p>Python, machine learning, data analysis</p>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <section id="skills" class="tint">
-    <div class="wrap cols">
-      <h2>Technical skills</h2>
-      <dl class="rows">
-        <div><dt>Languages</dt><dd>Java, JavaScript</dd></div>
-        <div><dt>Backend</dt><dd>Spring Boot, REST APIs, Servlets</dd></div>
-        <div><dt>Frontend</dt><dd>React.js, HTML5, CSS3, Bootstrap</dd></div>
-        <div><dt>Database</dt><dd>MySQL, SQL</dd></div>
-        <div><dt>Authentication</dt><dd>JWT, OAuth (basic knowledge)</dd></div>
-        <div><dt>Version control</dt><dd>Git, GitHub</dd></div>
-        <div><dt>Tools</dt><dd>Postman, Maven, Visual Studio Code, Spring Tool Suite, Eclipse</dd></div>
+      <dl class="stats">
+        <div><svg><use href="#code"/></svg><dd>3</dd><dt>Projects built</dt></div>
+        <div><svg><use href="#target"/></svg><dd>90%+</dd><dt>Accuracy of my ML classifier</dt></div>
+        <div><svg><use href="#cap"/></svg><dd>7.7 / 10</dd><dt>CGPA, B.E. Computer Science</dt></div>
+        <div><svg><use href="#clock"/></svg><dd>30 hours</dd><dt>Smart India Hackathon volunteer, 2023</dt></div>
       </dl>
     </div>
   </section>
 
-  <section id="education" class="wrap cols">
-    <h2>Education and experience</h2>
-    <dl class="rows">
-      <div><dt>Degree</dt><dd>Bachelor of Engineering in Computer Science<span>Anand Institute of Higher Technology. CGPA 7.7 / 10</span></dd></div>
-      <div><dt>Certification</dt><dd>Full Stack Java Developer<span>FITA Academy</span></dd></div>
-      <div><dt>Volunteering</dt><dd>Smart India Hackathon<span>30 hours in 2023</span></dd></div>
-      <div><dt>Languages</dt><dd>English and Tamil<span>English: professional working proficiency. Tamil: native</span></dd></div>
-    </dl>
+  <section id="skills">
+    <div class="wrap">
+      <div class="title"><p>My skills</p><h2>Technologies I use</h2></div>
+      <ul class="skills" id="skillList"></ul>
+      <p class="more">Also: SQL, OAuth (basic knowledge), Visual Studio Code, Spring Tool Suite and Eclipse</p>
+    </div>
+  </section>
+
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <div class="title"><p>Featured projects</p><h2>Some of my recent work</h2></div>
+      <div class="cards">
+        <article>
+          <svg class="art" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="g1" x2="1" y2="1"><stop stop-color="#5b2a9e"/><stop offset="1" stop-color="#1b1038"/></linearGradient></defs>
+            <path fill="url(#g1)" d="M0 0h400v190H0z"/>
+            <g transform="rotate(-9 200 100) translate(52 30)"><rect width="340" height="230" rx="10" fill="#120b27"/><rect width="340" height="26" rx="10" fill="#21153f"/><circle cx="16" cy="13" r="4" fill="#c084fc"/><rect x="250" y="8" width="74" height="10" rx="5" fill="#a855f7"/><g id="shelf"></g></g>
+          </svg>
+          <div>
+            <h3>Online Grocery Store</h3>
+            <p>A secure full stack grocery system with user login, product management and order processing.</p>
+            <p class="chips"><span>Spring Boot</span><span>React.js</span><span>MySQL</span><span>JWT</span></p>
+            <details><summary>View details</summary>
+              <ul><li>RESTful APIs in Spring Boot connecting the frontend and backend</li><li>JWT authentication for secure user sessions</li><li>Responsive, user-friendly frontend in React.js</li></ul>
+            </details>
+          </div>
+        </article>
+        <article>
+          <svg class="art" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#e9e8ff"/><stop offset="1" stop-color="#b9b6f5"/></linearGradient></defs>
+            <path fill="url(#g2)" d="M0 0h400v190H0z"/>
+            <g transform="rotate(-9 200 100) translate(52 30)"><rect width="340" height="230" rx="10" fill="#fff"/><rect width="70" height="230" rx="10" fill="#f0effe"/><circle cx="22" cy="22" r="8" fill="#6d5cf6"/><path d="M14 50h42M14 68h34M14 86h40M14 104h30" stroke="#c4c0f2" stroke-width="7" stroke-linecap="round"/><g id="people"></g></g>
+          </svg>
+          <div>
+            <h3>Placement Management System</h3>
+            <p>A web platform for student placements, company registrations and interview scheduling.</p>
+            <p class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML &amp; CSS</span></p>
+            <details><summary>View details</summary>
+              <ul><li>Interfaces for students, placement officers and company HRs</li><li>PHP backend for student profiles, job postings and application tracking</li><li>MySQL operations for registrations, job listings and placement records</li></ul>
+            </details>
+          </div>
+        </article>
+        <article>
+          <svg class="art" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path fill="#08131a" d="M0 0h400v190H0z"/>
+            <g transform="rotate(-9 200 100) translate(52 30)"><rect width="340" height="230" rx="10" fill="#0e1f28"/><path d="M24 20v140h196" fill="none" stroke="#2f4a55" stroke-width="2"/><g id="points"></g><path d="M36 150Q110 120 206 30" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 6"/><circle cx="280" cy="80" r="32" fill="none" stroke="#1f3a45" stroke-width="10"/><circle cx="280" cy="80" r="32" fill="none" stroke="#2dd4bf" stroke-width="10" pathLength="100" stroke-dasharray="90 100" transform="rotate(-90 280 80)"/></g>
+          </svg>
+          <div>
+            <h3>Mushroom Classification</h3>
+            <p>A machine learning model that predicts whether a mushroom is edible or poisonous, with 90%+ accuracy.</p>
+            <p class="chips"><span>Python</span><span>Machine learning</span><span>Data analysis</span></p>
+            <details><summary>View details</summary>
+              <ul><li>Built as an IBM Developer Skill Network project</li><li>Data preprocessing, feature engineering and model evaluation</li><li>Insights into safe and unsafe mushroom species</li></ul>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap three">
+      <div>
+        <p class="over">Let's work together</p>
+        <h2>Have a role or project in mind?</h2>
+        <p class="lead">I'd be glad to hear about it. Email is the best way to reach me.</p>
+        <a class="btn" href="mailto:praveen5698a@gmail.com">Get in touch<svg><use href="#arrow"/></svg></a>
+      </div>
+      <div class="edu">
+        <p class="over">Education and certification</p>
+        <h3>B.E. in Computer Science</h3>
+        <p>Anand Institute of Higher Technology</p>
+        <h3>Full Stack Java Developer</h3>
+        <p>Certification, FITA Academy</p>
+      </div>
+      <div>
+        <p class="over">Find me</p>
+        <p class="social">
+          <a href="https://github.com/praveen5698a" target="_blank" rel="noopener"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" width="24" height="24">GitHub</a>
+          <a href="https://www.linkedin.com/in/praveen5698a" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="" width="24" height="24">LinkedIn</a>
+        </p>
+        <a class="way" href="mailto:praveen5698a@gmail.com"><svg><use href="#mail"/></svg>praveen5698a@gmail.com</a>
+        <a class="way" href="tel:+916383352787"><svg><use href="#phone"/></svg>+91 63833 52787</a>
+        <span class="way"><svg><use href="#pin"/></svg>Chennai, India</span>
+      </div>
+    </div>
   </section>
 </main>
+<footer><div class="wrap">© 2026 Praveen Kumar A</div></footer>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Get in touch</h2>
-    <dl>
-      <div><dt>Email</dt><dd><a href="mailto:praveen5698a@gmail.com">praveen5698a@gmail.com</a></dd></div>
-      <div><dt>Phone</dt><dd><a href="tel:+916383352787">+91 63833 52787</a></dd></div>
-      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/praveen5698a" target="_blank" rel="noopener">in/praveen5698a</a></dd></div>
-      <div><dt>GitHub</dt><dd><a href="https://github.com/praveen5698a" target="_blank" rel="noopener">praveen5698a</a></dd></div>
-    </dl>
-  </div>
-</footer>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const logo = (n, v = 'original') => `https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/${n}/${n}-${v}.svg`;
+  const store = 'Online Grocery Store', place = 'Placement Management System';
+  // name, icon, where it was used
+  const skills = [
+    ['Java', 'java', store], ['Spring Boot', 'spring', store], ['React.js', 'react', store],
+    ['MySQL', 'mysql', 'Grocery and placement systems'], ['JavaScript', 'javascript', place], ['HTML5', 'html5', place],
+    ['CSS3', 'css3', place], ['PHP', 'php', place], ['Python', 'python', 'Mushroom Classification'],
+    ['Bootstrap', 'bootstrap', 'Responsive layouts'], ['Git and GitHub', 'git', 'Version control'], ['Postman', 'postman', 'API testing'],
+    ['Maven', 'maven', 'Java builds'], ['REST APIs', '', store], ['JWT', '', 'User authentication'], ['Servlets', '', 'Java backend']
+  ];
+  const icon = ([n, i]) => i ? `<img src="${logo(i)}" alt="" width="30" height="30">` : '<svg><use href="#code"/></svg>';
+  $('skillList').innerHTML = skills.map(s => `<li>${icon(s)}<b>${s[0]}</b><span>${s[2]}</span></li>`).join('');
+  $('logos').innerHTML = ['Java', 'Spring Boot', 'React.js', 'JavaScript', 'HTML5', 'CSS3', 'MySQL', 'Git and GitHub']
+    .map(n => { const s = skills.find(k => k[0] === n); return `<li><img src="${logo(s[1])}" alt="${n}" title="${n}" width="32" height="32"></li>`; }).join('');
+
+  // artwork on the project cards
+  $('shelf').innerHTML = ['#f97316', '#22c55e', '#eab308', '#ef4444', '#a855f7', '#84cc16'].map((c, i) => {
+    const x = 16 + i % 3 * 106, y = 40 + (i > 2) * 92;
+    return `<rect x="${x}" y="${y}" width="96" height="82" rx="8" fill="#21153f"/><circle cx="${x + 48}" cy="${y + 30}" r="18" fill="${c}"/><path d="M${x + 48} ${y + 14}q4-10 12-8" stroke="#4ade80" stroke-width="4" fill="none"/><rect x="${x + 12}" y="${y + 60}" width="44" height="7" rx="3" fill="#6b5a9a"/><rect x="${x + 66}" y="${y + 57}" width="20" height="13" rx="4" fill="#a855f7"/>`;
+  }).join('');
+  $('people').innerHTML = [0, 1, 2, 3, 4].map(i => {
+    const y = 18 + i * 34;
+    return `<rect x="84" y="${y}" width="240" height="26" rx="6" fill="#f7f6ff"/><circle cx="100" cy="${y + 13}" r="8" fill="${['#8b7cf8', '#60a5fa', '#c084fc', '#818cf8', '#38bdf8'][i]}"/><rect x="118" y="${y + 9}" width="${[80, 64, 92, 70, 84][i]}" height="7" rx="3" fill="#b9b6d8"/><rect x="262" y="${y + 6}" width="50" height="14" rx="7" fill="${i % 2 ? '#d9d5fd' : '#6d5cf6'}"/>`;
+  }).join('');
+  const pts = [[48, 60], [66, 88], [84, 48], [100, 76], [120, 40], [58, 118], [92, 104], [140, 56], [130, 84], [44, 92], [110, 140], [140, 122], [160, 96], [176, 128], [196, 88], [204, 120], [168, 146], [188, 64], [148, 148], [210, 146]];
+  $('points').innerHTML = pts.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="5" fill="${i < 10 ? '#2dd4bf' : '#fb7185'}"/>`).join('');
+
+  // underline the section being read
+  const links = [...document.querySelectorAll('nav a')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section').forEach(s => spy.observe(s));
+}
+</script>
 </body>
 </html>
