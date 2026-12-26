@@ -78,7 +78,7 @@ dt { color: var(--soft); font-size: 15px; }
 .rows dd span { display: block; font-size: 16px; font-weight: 400; color: var(--soft); }
 
 footer { background: #12151c; color: #fff; padding-block: clamp(52px, 6vw, 84px); }
-footer dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 20px 32px; margin-top: 28px; }
+footer dl { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 20px 32px; margin-top: 28px; }
 footer dt { color: #a9afbd; }
 footer dd { font-size: clamp(18px, 1.9vw, 23px); font-weight: 500; }
 footer a { display: inline-flex; align-items: center; min-height: 44px; }
