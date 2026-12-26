@@ -107,7 +107,8 @@ article.job > div, .job ul { padding: 28px; }
 article { border: 1px solid var(--line); border-radius: 10px; background: var(--card); overflow: hidden; }
 .art { display: block; width: 100%; aspect-ratio: 400 / 190; stroke: none; }
 article > div { padding: 22px; }
-article h3 + p { margin-top: 8px; color: var(--soft); font-size: 15px; }
+article h3 + p, .org + p { margin-top: 8px; color: var(--soft); font-size: 15px; }
+article h3 + .org { margin-top: 2px; color: var(--purple); font-size: 14px; font-weight: 600; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .chips span { padding: 3px 10px; border-radius: 5px; background: #1b2147; color: #cfc8ff; font-size: 13px; }
 summary { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: var(--purple); font-weight: 600; font-size: 15px; cursor: pointer; list-style: none; }
