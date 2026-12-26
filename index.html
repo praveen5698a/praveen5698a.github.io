@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=caa6c829">
+<link rel="stylesheet" href="style.css?v=ae17a605">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,6 +38,7 @@
     <nav aria-label="Main">
       <a href="#home" class="on">Home</a>
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
@@ -103,7 +104,27 @@
     </div>
   </section>
 
-  <section id="skills">
+  <section id="experience">
+    <div class="wrap">
+      <div class="title"><p>Experience</p><h2>Where I work now</h2></div>
+      <article class="job">
+        <div>
+          <h3>Developer</h3>
+          <p>NLC India Limited</p>
+          <p class="when"><svg><use href="#clock"/></svg>March 2026 &ndash; Present</p>
+          <p class="when"><svg><use href="#pin"/></svg>Neyveli, Tamil Nadu, India</p>
+        </div>
+        <ul>
+          <li>Develop web applications using Java and Spring Boot, with REST APIs and Oracle, MySQL and MariaDB databases.</li>
+          <li>Implement application security with Spring Security and JWT, and test for vulnerabilities using OWASP ZAP.</li>
+          <li>Deploy applications on Apache Tomcat in Windows and Linux.</li>
+          <li>Manage network switches, VLANs and routing, and support wireless access points, firewalls and servers.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="alt">
     <div class="wrap">
       <div class="title"><p>My skills</p><h2>Technologies I use</h2></div>
       <ul class="skills" id="skillList"></ul>
@@ -111,7 +132,7 @@
     </div>
   </section>
 
-  <section id="projects" class="alt">
+  <section id="projects">
     <div class="wrap">
       <div class="title"><p>Featured projects</p><h2>Some of my recent work</h2></div>
       <div class="cards">
@@ -163,7 +184,7 @@
     </div>
   </section>
 
-  <section id="contact">
+  <section id="contact" class="alt">
     <div class="wrap three">
       <div>
         <p class="over">Let's work together</p>
